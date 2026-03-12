@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mode Express – Boutique Vêtements</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:#f8f5ff;color:#222}
+header{background:linear-gradient(135deg,#7c3aed,#ec4899);padding:16px 32px;display:flex;align-items:center;justify-content:space-between}
+header h1{color:#fff;font-size:1.8rem;font-weight:800;letter-spacing:1px}
+nav a{color:#fff;text-decoration:none;margin-left:20px;font-weight:600;font-size:.95rem;opacity:.9}
+nav a:hover{opacity:1;text-decoration:underline}
+.hero{background:linear-gradient(135deg,#4f46e5,#7c3aed,#ec4899);color:#fff;text-align:center;padding:64px 20px}
+.hero h2{font-size:2.8rem;font-weight:800;margin-bottom:12px}
+.hero p{font-size:1.1rem;opacity:.9;margin-bottom:28px}
+.btn{background:#fff;color:#7c3aed;padding:14px 36px;border-radius:50px;font-weight:700;font-size:1rem;text-decoration:none;display:inline-block;transition:transform .2s}
+.btn:hover{transform:scale(1.05)}
+.badge{background:#ec4899;color:#fff;padding:4px 12px;border-radius:20px;font-size:.75rem;font-weight:600;margin-left:10px;vertical-align:middle}
+section{padding:48px 32px}
+section h3{font-size:1.6rem;font-weight:800;color:#4f46e5;margin-bottom:28px;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:24px}
+.card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 16px rgba(124,58,237,.1);transition:transform .2s}
+.card:hover{transform:translateY(-6px)}
+.card-img{width:100%;height:180px;object-fit:cover;display:flex;align-items:center;justify-content:center;font-size:4rem}
+.card-body{padding:16px}
+.card-body h4{font-size:1rem;font-weight:700;margin-bottom:6px}
+.card-body p{color:#666;font-size:.85rem;margin-bottom:10px}
+.price{color:#7c3aed;font-weight:800;font-size:1.1rem}
+.old{text-decoration:line-through;color:#aaa;font-size:.85rem;margin-left:6px}
+.tag{display:inline-block;background:#f0e7ff;color:#7c3aed;padding:2px 10px;border-radius:10px;font-size:.72rem;font-weight:600;margin-bottom:8px}
+.promo{background:linear-gradient(135deg,#fef3c7,#fde68a);border-radius:20px;padding:32px;text-align:center;margin:0 32px 32px}
+.promo h3{color:#92400e;font-size:1.4rem}
+.promo p{color:#78350f;margin:8px 0 16px}
+.promo .btn{background:#f59e0b;color:#fff}
+.cats{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;padding:32px}
+.cat{background:#fff;border:2px solid #e9d5ff;border-radius:14px;padding:16px 28px;font-weight:700;color:#7c3aed;cursor:pointer;transition:all .2s}
+.cat:hover,.cat.active{background:#7c3aed;color:#fff;border-color:#7c3aed}
+footer{background:#1e1b4b;color:#a5b4fc;text-align:center;padding:28px;font-size:.9rem}
+footer strong{color:#fff}
+</style>
+</head>
+<body>
+<header>
+  <h1>👗 Mode Express</h1>
+  <nav>
+    <a href="#">Accueil</a>
+    <a href="#">Femme</a>
+    <a href="#">Homme</a>
+    <a href="#">Enfant</a>
+    <a href="#">🛒 Panier (3)</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>La Mode à Votre Style ✨</h2>
+  <p>Nouvelle collection printemps-été 2024 – Livraison gratuite dès 50€ <span class="badge">NOUVEAU</span></p>
+  <a href="#" class="btn">Découvrir la collection</a>
+</div>
+
+<div class="cats">
+  <div class="cat active">Tous</div>
+  <div class="cat">👗 Robes</div>
+  <div class="cat">👖 Pantalons</div>
+  <div class="cat">👕 T-shirts</div>
+  <div class="cat">🧥 Vestes</div>
+  <div class="cat">👟 Accessoires</div>
+</div>
+
+<section>
+  <h3>🔥 Meilleures Ventes</h3>
+  <div class="grid">
+    <div class="card">
+      <div class="card-img" style="background:#fce7f3">👗</div>
+      <div class="card-body">
+        <span class="tag">FEMME</span>
+        <h4>Robe Fleurie Évasée</h4>
+        <p>Tissu léger, coupe moderne</p>
+        <span class="price">39,90€</span><span class="old">59,90€</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-img" style="background:#e0e7ff">👕</div>
+      <div class="card-body">
+        <span class="tag">HOMME</span>
+        <h4>T-shirt Premium Slim</h4>
+        <p>100% coton biologique</p>
+        <span class="price">24,90€</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-img" style="background:#d1fae5">🧥</div>
+      <div class="card-body">
+        <span class="tag">TENDANCE</span>
+        <h4>Veste Légère Oversize</h4>
+        <p>Parfaite pour mi-saison</p>
+        <span class="price">69,90€</span><span class="old">89,90€</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-img" style="background:#fef9c3">👖</div>
+      <div class="card-body">
+        <span class="tag">UNISEXE</span>
+        <h4>Jean Coupe Droite</h4>
+        <p>Denim stretch confortable</p>
+        <span class="price">49,90€</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="promo">
+  <h3>🎁 Offre Spéciale – Code FRENCH20</h3>
+  <p>-20% sur toute la collection avec le code promo. Valable jusqu'au 30 juin !</p>
+  <a href="#" class="btn">J'en profite maintenant</a>
+</div>
+
+<section>
+  <h3>🆕 Nouveautés</h3>
+  <div class="grid">
+    <div class="card">
+      <div class="card-img" style="background:#ffe4e6">🩱</div>
+      <div class="card-body">
+        <span class="tag">NOUVEAU</span>
+        <h4>Top Brodé Bohème</h4>
+        <p>Broderies artisanales</p>
+        <span class="price">34,90€</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-img" style="background:#f0fdf4">🧣</div>
+      <div class="card-body">
+        <span class="tag">ACCESSOIRE</span>
+        <h4>Écharpe Soie Pure</h4>
+        <p>Motifs exclusifs 2024</p>
+        <span class="price">29,90€</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-img" style="background:#f5f3ff">🩲</div>
+      <div class="card-body">
+        <span class="tag">HOMME</span>
+        <h4>Short Sport Respirant</h4>
+        <p>Matière technique légère</p>
+        <span class="price">27,90€</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-img" style="background:#fff7ed">🧤</div>
+      <div class="card-body">
+        <span class="tag">ACCESSOIRE</span>
+        <h4>Sac Cabas Cuir</h4>
+        <p>Cuir vegan résistant</p>
+        <span class="price">79,90€</span><span class="old">99€</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <strong>Mode Express</strong> – © 2024 | Livraison 48h 🚚 | Retours gratuits 30j | <a href="#" style="color:#a5b4fc">Contact</a> | <a href="#" style="color:#a5b4fc">CGV</a>
+</footer>
+</body>
+</html>
